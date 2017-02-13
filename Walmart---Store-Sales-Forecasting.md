@@ -33,7 +33,7 @@ CPI - the consumer price index
 Unemployment - the unemployment rate
 IsHoliday - whether the week is a special holiday week
 
-### For convenience, the four holidays fall within the following weeks in the dataset (not all holidays are in the data):
+_For convenience, the four holidays fall within the following weeks in the dataset (not all holidays are in the data)_ :
 
 * Super Bowl: 12-Feb-10, 11-Feb-11, 10-Feb-12, 8-Feb-13
 * Labor Day: 10-Sep-10, 9-Sep-11, 7-Sep-12, 6-Sep-13
