@@ -33,6 +33,13 @@ CPI - the consumer price index
 Unemployment - the unemployment rate
 IsHoliday - whether the week is a special holiday week
 
+###Stored files
+
+* /FileStore/tables/ld3y333r1487011469499/stores.csv
+* /FileStore/tables/ld3y333r1487011469499/train.csv
+* /FileStore/tables/ld3y333r1487011469499/features.csv
+* /FileStore/tables/ld3y333r1487011469499/test.csv
+
 _For convenience, the four holidays fall within the following weeks in the dataset (not all holidays are in the data)_ :
 
 * Super Bowl: 12-Feb-10, 11-Feb-11, 10-Feb-12, 8-Feb-13
